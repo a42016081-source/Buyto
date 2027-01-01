@@ -3471,7 +3471,7 @@ def main():
         .post_init(_post_init)
         .build()
     )
-    app.add_handler(CommandHandler("start", track_user_decorator(start)))
+    app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("key", track_user_decorator(generate_keys)))
     app.add_handler(CommandHandler("redeem", track_user_decorator(redeem_key)))
     app.add_handler(CommandHandler("addpxy", track_user_decorator(add_single_proxy)))
