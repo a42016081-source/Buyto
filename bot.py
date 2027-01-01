@@ -1950,10 +1950,7 @@ async def msttxt_mass_check(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # ==================== SINGLE CHECK ====================
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    track_user(update.effective_user.id)
-    text, kb = get_main_menu()
-    clean, ents = build_entities_with_custom_emojis(text)
-    await update.message.reply_text(clean, entities=ents, reply_markup=kb, disable_web_page_preview=True)
+    await update.effective_message.reply_text("Welcome! Bot is online.")
 
 async def sh_single_check(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_id = update.effective_user.id
